@@ -7,10 +7,10 @@ _websync_ does not support being prompted for a password so the key needs to be 
 
 copy ssh id to target (`brew install ssh-copy-id`)
 
-    ssh-copy-id <username>@<hostname>
+    ssh-copy-id <username>@<hostname>:<port>
 
 ### Ubuntu
 
 copy ssh id to target
 
-    ssh-copy-id <username>@<hostname>
+    ssh-copy-id <username>@<hostname>:<port>
