@@ -6,3 +6,5 @@ Welcome to the websync wiki!
 - [Ubuntu](https://github.com/furier/websync/wiki/Installation---Ubuntu)
 
 Most unix like systems should be supported, but have only been tested for OS X and Ubuntu.
+
+- [Remote targets](https://github.com/furier/websync/wiki/Remote-targets)
