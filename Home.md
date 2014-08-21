@@ -9,4 +9,4 @@ Most unix like systems should be supported, but have only been tested for OS X a
 
 - [Remote targets](https://github.com/furier/websync/wiki/Remote-targets)
 
-# FAQ
+# [FAQ](https://github.com/furier/websync/wiki/FAQ)
