@@ -31,8 +31,8 @@ Run _websync_
     gulp
     
     //Build for production
-    gulp build
-    cd build
+    gulp dist
+    cd dist
     node server.js
     
 Use _websync_
