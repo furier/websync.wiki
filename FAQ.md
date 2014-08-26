@@ -8,6 +8,17 @@ Rsync is rarely used with windows, _(tho a windows version do exist)_ and curren
 
 Maybe, depends on the demand... _(which will doubtedly happen)_
 
+## Common
+
+#### Why is it/there not a thick client?
+
+_websync_ is intended to be running as a _service_ in the background on a server or some other form of always on device running a unix like operating system. That way rsync jobs will run as scheduled and your rsync jobs can be managed remotely.
+
+##### If you just added the rsync commands to crontab or equivalent, you wouldn't need a running service?
+
+Yes thats true, but then your could not manage rsync jobs remotely and have them all neatly in one place.
+Also it was easier to pick up the rsync jobs output and display them live this way.
+
 ## Contribute
 
 #### How can I contribute?
