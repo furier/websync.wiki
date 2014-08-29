@@ -35,9 +35,7 @@
     cd dist
     node server.js
     
-Use _websync_
-
-goto [`http://localhost:3000`](http://localhost:3000)
+To use _websync_ goto [`http://localhost:3000`](http://localhost:3000)
     
 Depending on how you have configured _websync_ the url above may vary...
 
