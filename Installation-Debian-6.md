@@ -1,45 +1,58 @@
 # Installation Debian 6
 
-## as `Root`
+## Install requirements
 
-### get git
+As `root`
+
+Install git
+
     apt-get install git-core
-    cd /home/<username>
 
-### clone node git repo
+Clone node.js git repository
+
+    cd /home/<username>
     git clone https://github.com/joyent/node.git
     cd node
 
-### checkout latest stable version
+Checkout latest stable version
+
     git checkout v0.10.31
 
-### install node
+Install node
+
     make
     make test
     make install
 
-### Check node is installed correctly
+Check node is installed correctly
+
     node -v
     npm -v
 
-### Install some global packages
+Install some global packages
+
     npm install -g bower
     npm install -g gulp
 
     exit
 
-## as `<username>`
+## Install websync
 
-### get websync
+As `<username>`
+
+Get websync
+
     cd ~
     git clone https://github.com/furier/websync.git
     cd websync
     npm install
     bower install
 
-### build websync
+Build websync
+
     gulp dist
 
-### run websync
+Run websync
+
     cd dist
     node server.js
