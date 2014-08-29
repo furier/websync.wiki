@@ -22,6 +22,10 @@
     node -v
     npm -v
 
+### Install some global packages
+    npm install -g bower
+    npm install -g gulp
+
     exit
 
 ## as `<username>`
@@ -31,8 +35,6 @@
     git clone https://github.com/furier/websync.git
     cd websync
     npm install
-    npm install -g bower
-    npm install -g gulp
 
 ### build websync
     gulp dist
