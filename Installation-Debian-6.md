@@ -35,6 +35,7 @@
     git clone https://github.com/furier/websync.git
     cd websync
     npm install
+    bower install
 
 ### build websync
     gulp dist
