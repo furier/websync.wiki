@@ -53,10 +53,12 @@ Build websync
     // Development
     gulp
 
-    // Production
+    // Build for Production
     gulp dist
 
 ## Run websync
 
     cd dist
     node server.js
+
+Now goto [http://localhost:3000](http://localhost:3000)
