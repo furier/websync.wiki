@@ -17,8 +17,9 @@ Install _websync_
     cd ~
     git clone https://github.com/furier/websync.git
     cd websync
-    bower install
     npm install
+    npm install -g bower
+    bower install
     
 Run _websync_
 
