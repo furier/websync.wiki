@@ -6,13 +6,11 @@
 - [node.js](http://nodejs.org/)
 - [sshpass](http://sourceforge.net/projects/sshpass/)
 
-## Instructions
-
-Install requirements
+## Install requirements
 
     sudo apt-get install git, nodejs, sshpass
     
-Install _websync_
+## Install _websync_
 
     cd ~
     git clone https://github.com/furier/websync.git
@@ -21,7 +19,7 @@ Install _websync_
     npm install -g bower
     bower install
     
-Run _websync_
+## Run _websync_
 
     //Development
     gulp
@@ -31,9 +29,7 @@ Run _websync_
     cd dist
     node server.js
     
-Use _websync_
-
-goto [`http://localhost:3000`](http://localhost:3000)
+Now goto [`http://localhost:3000`](http://localhost:3000)
     
 Depending on how you have configured _websync_ the url above may vary...
 
