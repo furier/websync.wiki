@@ -12,7 +12,7 @@ Maybe, depends on the demand... _(which will doubtedly happen)_
 
 #### Why is it/there not a thick client?
 
-_websync_ is intended to be running as a _service_ in the background on a server or some other form of always on device running a unix like operating system. That way rsync jobs will run as scheduled and your rsync jobs can be managed remotely.
+_websync_ is intended to run as a _service_, in the background on a server or some other form of always on device running a unix like operating system. With a web platform rsync tasks can be managed remotely, and with a node backend it can run on almost every system.
 
 ##### If you just added the rsync commands to crontab or equivalent, you wouldn't need a running service?
 
