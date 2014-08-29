@@ -1,4 +1,4 @@
-# Installation Debian 6
+# Installation - Debian 6
 
 ## Install requirements
 
