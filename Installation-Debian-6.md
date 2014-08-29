@@ -50,6 +50,10 @@ Get websync
 
 Build websync
 
+    // Development
+    gulp
+
+    // Production
     gulp dist
 
 ## Run websync
