@@ -17,12 +17,16 @@
     
 ## Install _websync_
 
+Get _websync_
+
     cd ~
     git clone https://github.com/furier/websync.git
     cd websync
     npm install
     npm install -g bower
     bower install
+
+Build _websync_
 
     //Development
     gulp
