@@ -1,4 +1,4 @@
-# Installation - Ubuntu
+# Installation - Ubuntu 12.04
 
 ## Requirements
 
