@@ -8,16 +8,14 @@
 - [ssh-copy-id](http://linux.die.net/man/1/ssh-copy-id)
 - [sshpass](http://sourceforge.net/projects/sshpass/)
 
-## Instructions
-
-Install requirements
+## Install requirements
 
     brew install git
     brew install node
     brew install ssh-copy-id
     brew install https://raw.github.com/eugeneoden/homebrew/eca9de1/Library/Formula/sshpass.rb
     
-Install _websync_
+## Install _websync_
 
     cd ~
     git clone https://github.com/furier/websync.git
@@ -25,14 +23,15 @@ Install _websync_
     npm install
     npm install -g bower
     bower install
-    
-Run _websync_
 
     //Development
     gulp
     
     //Build for production
     gulp dist
+    
+## Run _websync_
+
     cd dist
     node server.js
     
