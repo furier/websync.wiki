@@ -18,14 +18,15 @@
     npm install
     npm install -g bower
     bower install
-    
-## Run _websync_
 
     //Development
     gulp
     
     //Build for production
     gulp dist
+    
+## Run _websync_
+
     cd dist
     node server.js
     
