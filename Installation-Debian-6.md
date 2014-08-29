@@ -52,7 +52,7 @@ Build websync
 
     gulp dist
 
-Run websync
+## Run websync
 
     cd dist
     node server.js
