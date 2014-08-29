@@ -12,12 +12,16 @@
     
 ## Install _websync_
 
+Get _websync_
+
     cd ~
     git clone https://github.com/furier/websync.git
     cd websync
     npm install
     npm install -g bower
     bower install
+
+Build _websync_
 
     //Development
     gulp
@@ -30,8 +34,8 @@
     cd dist
     node server.js
     
-Now goto [`http://localhost:3000`](http://localhost:3000)
-    
+Now goto [`http://localhost:3000`](http://localhost:3000)  
+
 Depending on how you have configured _websync_ the url above may vary...
 
 ## Configurations
