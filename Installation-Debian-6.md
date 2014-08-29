@@ -36,11 +36,11 @@ Install some global packages
 
     exit
 
-## Install websync
+## Install _websync_
 
 As `<username>`
 
-Get websync
+Get _websync_
 
     cd ~
     git clone https://github.com/furier/websync.git
@@ -48,7 +48,7 @@ Get websync
     npm install
     bower install
 
-Build websync
+Build _websync_
 
     // Development
     gulp
@@ -56,9 +56,22 @@ Build websync
     // Build for Production
     gulp dist
 
-## Run websync
+## Run _websync_
 
     cd dist
     node server.js
 
-Now goto [http://localhost:3000](http://localhost:3000)
+To use _websync_ goto [`http://localhost:3000`](http://localhost:3000)
+    
+Depending on how you have configured _websync_ the url above may vary...
+
+## Configurations
+
+    dist/lib/config/env/*.js
+    
+Configure the `<environment>.js` file you want to run _websync_ with,
+and then set the `NODE_ENV` to the appropriate `<environment>` name to load the correct configurations.
+    
+    dist/lib/config/env/all.js
+    
+`all.js` will load for all environments.
