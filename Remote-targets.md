@@ -14,3 +14,9 @@ copy ssh id to target (`brew install ssh-copy-id`)
 copy ssh id to target
 
     ssh-copy-id <username>@<hostname>:<port>
+
+### Debian
+
+copy ssh id to target
+
+    ssh-copy-id <username>@<hostname>:<port>
