@@ -13,7 +13,7 @@
     brew install git
     brew install node
     brew install ssh-copy-id
-    brew install https://raw.github.com/eugeneoden/homebrew/eca9de1/Library/Formula/sshpass.rb
+    brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb
     
 ## Install _websync_
 
