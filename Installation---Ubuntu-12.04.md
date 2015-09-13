@@ -8,7 +8,7 @@
 
 ## Install requirements
 
-    sudo apt-get install git, nodejs, sshpass
+    sudo apt-get install git nodejs sshpass npm
     
 ## Install _websync_
 
